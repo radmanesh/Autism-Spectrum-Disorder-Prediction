@@ -1,0 +1,8 @@
+AML_Autism_Detection.pdf
+AML_Autism_Detection.pptx
+/*.png
+/*.pth
+__pycache__
+gradcam_analysis
+occlusion_analysis
+data/

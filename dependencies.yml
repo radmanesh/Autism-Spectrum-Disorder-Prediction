@@ -1,0 +1,37 @@
+# Conda environment for the ASD facial-image classification project.
+#
+# Create:   conda env create -f dependencies.yml
+# Activate: conda activate cnn
+#
+# Versions match the environment the experiments were run in.
+# facenet-pytorch 2.6.0 requires torch<2.3 and pillow<10.3, which is why
+# torch, torchvision and pillow are pinned to these versions.
+
+name: cnn
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      # Deep learning
+      - torch==2.2.2
+      - torchvision==0.17.2
+      - timm==1.0.26                # ConvNeXtV2, DINOv2, EVA-02 backbones
+      - facenet-pytorch==2.6.0      # InceptionResnetV1 pretrained on VGGFace2
+
+      # Interpretability (analyze_gradcam.py, analyze_occlusion.py)
+      - grad-cam==1.5.5
+      - opencv-python==4.13.0.92
+      - umap-learn==0.5.12
+
+      # Data, metrics and plotting
+      - numpy==1.26.4
+      - pillow==10.2.0
+      - scikit-learn==1.8.0
+      - matplotlib==3.10.8
+      - tqdm==4.67.3
+
+      # Notebook (visualize_dataset.ipynb)
+      - notebook==7.5.5
+      - ipykernel==7.2.0
