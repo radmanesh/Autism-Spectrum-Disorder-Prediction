@@ -79,14 +79,13 @@ Non_Autistic.0.jpg
 ...
 ```
 
-Put the original Kaggle training images in `data/train/` and the test images in `data/test/`.
+Put the training images in `data/train/` and the test images in `data/test/`.
 
 ### 2.2 Getting the data
 
-The images are **not** in this repository, because the original dataset was withdrawn for lacking permission to use the children's photos. There are two ways to run the project:
+The images are **not** in this repository, because the original dataset was withdrawn for lacking permission to use the children's photos.
 
-- **Original dataset, on request.** The copy used in this study is available from the author on request, for research purposes only, and must not be redistributed.
-- **Any dataset in the same layout.** The scripts do not depend on this particular dataset. Any two-class set of images will work if it follows the layout below. If your class names differ, change `CLASSES` in the training scripts.
+To run the project, use any dataset in the same layout. The scripts do not depend on this particular dataset. Any two-class set of images will work if it follows the layout below. If your class names differ, change `CLASSES` in the training scripts.
 
 ```
 data/
